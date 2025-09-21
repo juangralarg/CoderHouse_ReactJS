@@ -1,0 +1,19 @@
+.contenedor {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: calc(100vh - 60px);
+  margin: 1px;
+  text-align: center;
+}
+
+.img-contenedor {
+  border-radius: 25px;
+    width: 250px; 
+  height: auto;
+}
+.contenedor h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
