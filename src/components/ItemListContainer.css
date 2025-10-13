@@ -1,19 +1,9 @@
-.contenedor {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  height: calc(100vh - 60px);
-  margin: 1px;
-  text-align: center;
+.item-list-container {
+    padding: 20px;
 }
 
-.img-contenedor {
-  border-radius: 25px;
-    width: 250px; 
-  height: auto;
-}
-.contenedor h1 {
-  font-size: 2rem;
-  margin-bottom: 10px;
+.loading-message {
+    text-align: center;
+    margin-top: 50px;
+    font-size: 1.5rem;
 }

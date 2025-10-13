@@ -1,15 +1,10 @@
 .navbar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background-color: rgb(63, 63, 179);
-  color: white;
-  padding: 10px;
-  margin: 1px;
-}
-a:hover {
-  font-weight: bold;
-
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    padding: 1rem 2rem;
+    color: white;
 }
 .logo {
     overflow: hidden;
@@ -28,24 +23,38 @@ a:hover {
   object-fit: cover; 
 }
 
-.menu {
-  list-style: none;
-  display: flex;
-  gap: 15px;
-  margin: 0;
-  padding: 0;
+.brand {
+    font-size: 1.5rem;
+    margin: 0;
 }
 
-.menu li {
-  cursor: pointer;
-  color: white;
+.categories {
+    display: flex;
 }
 
+.navbar a {
+    text-decoration: none;
+    color: white;
+}
 
-@media (max-width: 600px) {
-  .menu {
-    flex-direction: column;
-    background-color: #333;
-    padding: 10px;
-  }
+.Option {
+    color: white;
+    text-decoration: none;
+    margin: 0 1rem;
+    padding: 0.5rem;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.Option:hover {
+    background-color: #555;
+}
+
+.ActiveOption {
+    color: #000;
+    background-color: #61dafb;
+    text-decoration: none;
+    margin: 0 1rem;
+    padding: 0.5rem;
+    border-radius: 5px;
 }
