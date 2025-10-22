@@ -7,7 +7,7 @@ const NavBar = () => {
     return (
         <nav className="navbar">
             
-            <Link to='/'>{/* El Link al inicio nos lleva a la ruta raíz '/' */}
+            <Link to='/'>
               <div className="logo">
                 <img src="/img/logoharduer.png" alt="logo" />
       </div>

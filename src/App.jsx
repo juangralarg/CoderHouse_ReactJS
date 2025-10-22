@@ -21,7 +21,7 @@ function App() {
         <Route path='/item/:itemId' element={<ItemDetailContainer />} />
 
         {/* Ruta "catch-all" para cuando no se encuentra lo que busco */}
-        <Route path='*' element={<h1 style={{textAlign: 'center', marginTop: '20px'}}>404 NOT FOUND</h1>} />
+        <Route path='*' element={<h4> 404 NOT FOUND: NO EXISTE ESTA CATEGORIA</h4>} />
       </Routes>
     </>
   );
